@@ -19,5 +19,5 @@ Ryan Edwards | redward1
 * [Team members](https://github.com/CMPUT301W24T44/QReate/blob/main/doc/team.txt)
 
 ### **Part 2**
-* Backlog
+* [Backlog](https://github.com/CMPUT301W24T44/QReate/wiki/Project-Part-2-Backlog)
 
