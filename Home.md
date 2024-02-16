@@ -21,4 +21,5 @@ Ryan Edwards | redward1
 ### **Part 2**
 * [Backlog](https://github.com/CMPUT301W24T44/QReate/wiki/Project-Part-2-Backlog)
 * [CRC Cards](https://github.com/CMPUT301W24T44/QReate/wiki/Project-Part-2-CRC-Cards)
+* [UI Mock-Up & Storyboard Sequence](https://github.com/CMPUT301W24T44/QReate/wiki/Project-Part-2-UI-Mock%E2%80%90Up-&-Storyboard-Sequence)
 
