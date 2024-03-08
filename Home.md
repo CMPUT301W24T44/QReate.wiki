@@ -30,4 +30,4 @@ Ryan Edwards | redward1
 * [UI Mock-Up & Storyboard Sequence](https://github.com/CMPUT301W24T44/QReate/wiki/Project-Part-3-UI-Mock%E2%80%90Up-&-Storyboard-Sequence)
 * [UML Diagram](https://github.com/CMPUT301W24T44/QReate/wiki/Project-Part-3-UML-Diagram)
 * [Javadoc](https://github.com/CMPUT301W24T44/QReate/tree/main/JavaDoc)
-> Pathfile for generating Javadoc in build gradle has been commented out due to it being specific to user's device. JavaDoc will generate when that line is uncommented and the path has been declared. For now all JavaDoc files have been pushed into our repository
+> Pathfile for generating Javadoc in build gradle has been commented out due to it being specific to user's device. JavaDoc will generate when that line is uncommented and the path has been declared. For now all JavaDoc files have been pushed into our repository.
