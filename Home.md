@@ -4,6 +4,8 @@ Welcome to the QReate wiki!
 
 ## **Members**
 
+[Meeting Minutes](https://github.com/CMPUT301W24T44/QReate/tree/65e5637f1eda887dd0470b833e24d4a509650f9d/Meeting%20Minutes)
+
 Name | CCID.
 -- | --
 Denis Soh | dsoh
