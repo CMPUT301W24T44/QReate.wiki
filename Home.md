@@ -28,4 +28,5 @@ Ryan Edwards | redward1
 > Spring planning was integrated into our meeting minutes
 * [Product Backlog](https://github.com/CMPUT301W24T44/QReate/wiki/Project-Part-3-Product-Backlog)
 * [UI Mock-Up & Storyboard Sequence](https://github.com/CMPUT301W24T44/QReate/wiki/Project-Part-3-UI-Mock%E2%80%90Up-&-Storyboard-Sequence)
+* [UML Diagram](https://github.com/CMPUT301W24T44/QReate/wiki/Project-Part-3-UML-Diagram)
 
