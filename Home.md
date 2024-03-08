@@ -25,7 +25,7 @@ Ryan Edwards | redward1
 
 ### **Part 3**
 * [Sprint Planning](https://github.com/CMPUT301W24T44/QReate/tree/65e5637f1eda887dd0470b833e24d4a509650f9d/Meeting%20Minutes)
-> Spring planning was integrating into our meeting minutes
+> Spring planning was integrated into our meeting minutes
 * [Product Backlog](https://github.com/CMPUT301W24T44/QReate/wiki/Project-Part-3-Product-Backlog)
 
 
