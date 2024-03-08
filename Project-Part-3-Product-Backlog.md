@@ -1,0 +1,7 @@
+## **Organizer**
+
+## **Attendee**
+
+## **Both**
+
+## **Administrator**
