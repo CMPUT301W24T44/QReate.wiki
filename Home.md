@@ -36,3 +36,5 @@ Ryan Edwards | redward1
 * [Sprint Planning](https://github.com/CMPUT301W24T44/QReate/tree/65e5637f1eda887dd0470b833e24d4a509650f9d/Meeting%20Minutes)
 > Spring planning was integrated into our meeting minutes
 * [Product Backlog](https://github.com/orgs/CMPUT301W24T44/projects/1/views/1)
+* [UI Mock-Up & Storyboard Sequence](https://github.com/CMPUT301W24T44/QReate/wiki/Project-Part-4-UI-Mock%E2%80%90Up-&-StoryBoard-Sequence)
+* [UML Diagram](https://github.com/CMPUT301W24T44/QReate/wiki/Project-Part-4-UML-Diagram)
