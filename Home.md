@@ -31,3 +31,7 @@ Ryan Edwards | redward1
 * [UML Diagram](https://github.com/CMPUT301W24T44/QReate/wiki/Project-Part-3-UML-Diagram)
 * [Javadoc](https://github.com/CMPUT301W24T44/QReate/tree/main/JavaDoc)
 > Pathfile for generating Javadoc in build gradle has been commented out due to it being specific to user's device. JavaDoc will generate when that line is uncommented and the path has been declared. For now all JavaDoc files have been pushed into our repository.
+
+### **Part 4**
+* [Sprint Planning](https://github.com/CMPUT301W24T44/QReate/tree/65e5637f1eda887dd0470b833e24d4a509650f9d/Meeting%20Minutes)
+> Spring planning was integrated into our meeting minutes
