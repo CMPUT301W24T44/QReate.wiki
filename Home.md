@@ -1,8 +1,11 @@
-Welcome to the QReate wiki!
+# Welcome to the QReate wiki!
 
-[Problem Description](https://eclass.srv.ualberta.ca/mod/page/view.php?id=7590575)
+Problem Description:
 
-## **Members**=
+![image](https://github.com/CMPUT301W24T44/QReate/assets/145165683/e94eb597-7712-4b86-8948-290bb2788c4a)
+
+
+## **Members**
 
 Name | CCID.
 -- | --
